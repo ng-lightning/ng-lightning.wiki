@@ -1,10 +1,10 @@
 # New components 
 
-* Datatables [example](https://www.lightningdesignsystem.com/components/data-tables/)
-* Docked Composer. [example](https://www.lightningdesignsystem.com/components/docked-composer/)
-* Checkbox Toggle [example](https://www.lightningdesignsystem.com/components/forms/#flavor-checkbox-toggle)
-* Process [example](https://www.lightningdesignsystem.com/components/process/)
-* Trees [example](https://www.lightningdesignsystem.com/components/trees/)
+* [Datatables](https://www.lightningdesignsystem.com/components/data-tables/)
+* [Docked Composer](https://www.lightningdesignsystem.com/components/docked-composer/)
+* [Checkbox Toggle](https://www.lightningdesignsystem.com/components/forms/#flavor-checkbox-toggle)
+* [Process](https://www.lightningdesignsystem.com/components/process/)
+* [Trees](https://www.lightningdesignsystem.com/components/trees/)
 
 # Enhancments
 
